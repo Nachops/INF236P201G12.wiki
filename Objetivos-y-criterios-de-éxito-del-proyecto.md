@@ -1,0 +1,1 @@
+El objetivo de nuestro proyecto es la creación de un software seguro, eficiente y fácil de manejar, el cual tiene por objetivo la calendarización de horas médicas. El software debe ser capaz de registrar las horas y poder modificarlas en caso de que sea necesario. Adicionalmente, tanto el paciente como el personal administrativo deben ser capaces de ver su hora registrada.
