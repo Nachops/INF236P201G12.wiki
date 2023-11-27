@@ -1,0 +1,1 @@
+Los actores relevantes en este caso serán funcionarios administrativos de imagenología, Médico a cargo de imagenología y pacientes del hospital.
