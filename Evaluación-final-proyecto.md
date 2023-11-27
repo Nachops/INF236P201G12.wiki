@@ -1,0 +1,1 @@
+Como grupo, consideramos que nuestro proyecto logró satisfacer las principales dificultades que se encontraron en la comunicación del centro de salud. Con las HU quedan cubiertas en su mayoría por nuestro producto final aunque su estado de no es el finalizado. Faltó agrega un diseño mas armónico y funcionalidades que podrían potenciar el producto final. 
