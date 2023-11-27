@@ -1,1 +1,1 @@
-![Imagen_de_WhatsApp_2023-09-10_a_las_21.25.11](uploads/2d515639f195aacf69971d2864b5e856/Imagen_de_WhatsApp_2023-09-10_a_las_21.25.11.jpg)
+![image](https://github.com/Nachops/INF236P201G12/assets/112965241/69e5ec8f-ecd3-4dac-a819-fd282d531f5c)
