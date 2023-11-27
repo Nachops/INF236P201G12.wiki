@@ -1,4 +1,4 @@
-- [Identificación de los miembros del equipo.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Identificaci%C3%B3n-de-los-miembros-del-equipo)
+- [Identificación de los miembros del equipo.](https://github.com/Nachops/INF236P201G12/wiki/Identificaci%C3%B3n-de-los-miembros-del-equipo)
 - [Objetivos y criterios de éxito del proyecto.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Objetivos-y-criterios-de-%C3%A9xito-del-proyecto)
 - [Actores relevantes.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Actores-Relevantes)
 - [Diagrama de contexto.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Diagrama-de-contexto)
