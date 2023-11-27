@@ -1,4 +1,4 @@
 Diagramas en base a las 3 historias de usuarios:
-- [Diagrama de secuencia de la autorización de cambios de hora.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Diagrama-de-secuencia-de-la-autorizaci%C3%B3n-de-cambios-de-hora) 
-- [Diagrama de secuencia de la consulta de horarios de atención disponibles.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Diagrama-de-secuencia-de-la-consulta-de-horarios-de-atenci%C3%B3n-disponibles) 
-- [Diagrama de secuencia del registro de las horas reservadas por pacientes.](https://gitlab.inf.utfsm.cl/felipe.marchant/proyecto-inf236-grupo-12/-/wikis/Diagrama-de-secuencia-del-registro-de-las-horas-reservadas-por-pacientes) 
+- [Diagrama de secuencia de la autorización de cambios de hora.](https://github.com/Nachops/INF236P201G12/wiki/Diagrama-de-secuencia-de-la-autorizaci%C3%B3n-de-cambios-de-hora) 
+- [Diagrama de secuencia de la consulta de horarios de atención disponibles.](https://github.com/Nachops/INF236P201G12/wiki/Diagrama-de-secuencia-de-la-consulta-de-horarios-de-atenci%C3%B3n-disponibles) 
+- [Diagrama de secuencia del registro de las horas reservadas por pacientes.](https://github.com/Nachops/INF236P201G12/wiki/Diagrama-de-secuencia-del-registro-de-las-horas-reservadas-por-pacientes) 
